@@ -1,5 +1,5 @@
 // قارئي الذكي — Service Worker (الإصدار يُختم تلقائيًا عند النشر بواسطة tools/stamp.js)
-const VERSION='21.4.0',BUILD='bmx81n41t',C='qari-app-'+VERSION+'-'+BUILD;
+const VERSION='21.3.0',BUILD='dev',C='qari-app-'+VERSION+'-'+BUILD;
 const A=['./','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-64.png','./lib/pdf.worker.min.mjs','./lib/pdf-lib.min.js'];
 const clean=async r=>r.redirected?new Response(await r.blob(),{status:200,headers:r.headers}):r;
 // التثبيت ذرّي: إن فشل تنزيل أي ملف يفشل التثبيت كله ويبقى الإصدار السابق عاملًا
